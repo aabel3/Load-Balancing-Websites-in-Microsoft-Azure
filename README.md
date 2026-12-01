@@ -1,4 +1,4 @@
-# Azure Internal Load Balancing with Private DNS
+# Load Balancing Websites in Microsoft Azure
 
 A hands-on **Microsoft Azure** project that builds a highly available web tier behind an **internal Standard Load Balancer**. Two **Windows Server 2019 / IIS** web servers run in separate **availability zones**, a client VM in a second virtual network reaches them through **VNet peering**, and a **Private DNS zone** gives the site a friendly name. All VMs are private; administration goes through **Azure Bastion**.
 
